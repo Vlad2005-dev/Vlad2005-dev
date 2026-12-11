@@ -4,7 +4,7 @@ Physics undergraduate student at the University of Edinburgh who enjoys programm
 
 I enjoy problems that require working with real experimental data. From modelling in experimental physics to image analysis in medical and industrial context.
 
-In summer 2026, I completed an image processing and computer vision internship at ICOMAT. I built a Python tool that measures the carbon-fibre tape laid in each ply from overhead photos and compares it with the as-designed CAD, using image alignment, SSIM-based change detection and glare removal to try cope with reflective carbon fibre.
+In summer 2026, I completed an image processing and computer vision internship at ICOMAT. I built a Python tool that measures the carbon-fibre tape laid in each ply from overhead photos and compares it with the as-designed CAD, using image alignment, SSIM-based change detection and glare removal to try cope with intense light reflection of the carbon fibre.
 
 **Hackathons:** HRT trading hackathon (2nd place) · QRT · Hack the Burgh
 
