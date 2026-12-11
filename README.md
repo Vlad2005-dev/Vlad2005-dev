@@ -42,7 +42,7 @@ Lab reports and Python data analysis for three experiments:
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
 
-NumPy · SciPy · pandas · Matplotlib · PyTorch · ROOT · LaTeX · Git
+Also: NumPy · SciPy · pandas · Matplotlib · PyTorch · ROOT · LaTeX · Git
 
 ## Contact
 
