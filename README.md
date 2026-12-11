@@ -1,16 +1,16 @@
 # Vladimir Sheydorov
 
-Physics undergraduate student who enjoys programming. Here you will find some of my personal and university projects.
+Physics undergraduate student at the University of Edinburgh who enjoys programming. Here you will find some of my personal and university projects.
 
-Most of my work sits where experimental physics meets data analysis: calibrating detectors, fitting models to noisy measurements and writing analysis code that others can rerun.
+I enjoy problems that require working with real experimental data. From modelling in experimental physics to imaging in medical and industrial context.
 
-In summer 2026, I completed an image processing and computer vision internship at ICOMAT. I built a Python tool (OpenCV, scikit-image) that measures the carbon-fibre tape laid in each ply from overhead photos and compares it with the as-designed CAD, using image alignment, SSIM-based change detection and glare removal to cope with reflective carbon fibre.
+In summer 2026, I completed an image processing and computer vision internship at ICOMAT. I built a Python tool that measures the carbon-fibre tape laid in each ply from overhead photos and compares it with the as-designed CAD, using image alignment, SSIM-based change detection and glare removal to try cope with reflective carbon fibre.
 
 **Hackathons:** HRT trading hackathon (2nd place) · QRT · Hack the Burgh
 
 ## Interests
 
-- Statistical modelling of noisy data and maximum-likelihood fitting
+- Statistical modelling of noisy data
 - Imaging, computer vision and photodetectors
 - Machine learning for imaging and scientific data
 
