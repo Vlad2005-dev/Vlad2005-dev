@@ -33,7 +33,6 @@ Lab reports and Python data analysis for three experiments:
 - [Superconductivity](https://github.com/Vlad2005-dev/EP3-superconductivity): critical temperature and critical current density of a YBCO pellet from resistivity measurements
 
 ## I code with
-Python, C++, Java
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
@@ -41,8 +40,7 @@ Python, C++, Java
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
-
-Other tools: NumPy · SciPy · pandas · Matplotlib · PyTorch · ROOT · LaTeX · Git
+Tools: Python (NumPy, SciPy, pandas, Matplotlib, PyTorch, OpenCV), C++ (ROOT), Java, LaTeX, Git
 
 ## Contact
 
