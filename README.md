@@ -18,7 +18,7 @@ In summer 2026, I completed an image processing and computer vision internship a
 
 ### [SH light yield](https://github.com/Vlad2005-dev/sh-light-yield)
 
-My Senior Honours research project. PMT calibration and liquid-scintillator light-yield measurement, with analysis in ROOT/C++ .
+My Senior Honours research project. PMT calibration and liquid-scintillator light-yield measurement, with analysis in C++/ROOT.
 
 ### [CNN MRI denoising](https://github.com/Vlad2005-dev/cnn-MRI-denoising)
 
