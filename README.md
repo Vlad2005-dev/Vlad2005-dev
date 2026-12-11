@@ -13,8 +13,6 @@ I also placed 2nd with my team at the HRT trading hackathon.
 - Statistical modelling of noisy data and maximum-likelihood fitting
 - Imaging, computer vision and photodetectors
 - Machine learning for imaging and scientific data
-- Quantitative finance and trading, especially energy and commodities
-
 ## Selected work
 
 ### [SH light yield](https://github.com/Vlad2005-dev/sh-light-yield)
