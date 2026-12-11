@@ -4,6 +4,8 @@ Physics undergraduate student who enjoys programming. Here you will find some of
 
 Most of my work sits where experimental physics meets data analysis: calibrating detectors, fitting models to noisy measurements and writing analysis code that others can rerun.
 
+In summer 2026, I completed an image processing and computer vision internship at ICOMAT. I built a Python tool (OpenCV, scikit-image) that measures the carbon-fibre tape laid in each ply from overhead photos and compares it with the as-designed CAD, using image alignment, SSIM-based change detection and glare removal to cope with reflective carbon fibre.
+
 ## Interests
 
 - Statistical modelling of noisy data and maximum-likelihood fitting
@@ -20,10 +22,6 @@ PMT calibration and liquid-scintillator light-yield measurement, with analysis i
 ### [CNN MRI denoising](https://github.com/Vlad2005-dev/cnn-MRI-denoising)
 
 A convolutional autoencoder in PyTorch, trained to remove synthetic Gaussian noise from MR images.
-
-### [MRI motion analysis](https://github.com/Vlad2005-dev/MRI-motion-analysis)
-
-Extracting the motion parameters of a head phantom from EPI BOLD MR images taken at 2 s intervals, using FSL's MCFLIRT alongside Python analysis.
 
 ### Experimental Physics 3 labs
 
