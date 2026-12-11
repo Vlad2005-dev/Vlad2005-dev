@@ -30,7 +30,7 @@ Lab reports and Python data analysis for three experiments:
 
 - [Gamma-ray spectroscopy](https://github.com/Vlad2005-dev/EP3-gamma-spectroscopy): Gaussian peak fitting with Poisson maximum likelihood
 - [Loudspeaker resonance and impedance](https://github.com/Vlad2005-dev/EP3-loudspeaker-electromechanical-resonance-and-impedance): least-squares fitting of complex impedance
-- [Superconductivity](https://github.com/Vlad2005-dev/EP3-superconductivity): critical temperature and critical current density of a YBCO pellet, from resistivity measurements and a Bean-model fit
+- [Superconductivity](https://github.com/Vlad2005-dev/EP3-superconductivity): critical temperature and critical current density of a YBCO pellet, from resistivity measurements
 
 ## I code with
 
