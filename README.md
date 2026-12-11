@@ -6,6 +6,8 @@ Most of my work sits where experimental physics meets data analysis: calibrating
 
 In summer 2026, I completed an image processing and computer vision internship at ICOMAT. I built a Python tool (OpenCV, scikit-image) that measures the carbon-fibre tape laid in each ply from overhead photos and compares it with the as-designed CAD, using image alignment, SSIM-based change detection and glare removal to cope with reflective carbon fibre.
 
+I also placed 2nd with my team at the HRT trading hackathon.
+
 ## Interests
 
 - Statistical modelling of noisy data and maximum-likelihood fitting
