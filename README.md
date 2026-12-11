@@ -1,4 +1,4 @@
-# Vlad
+# Vladimir Sheydorov
 
 Physics undergraduate student who enjoys programming. Here you will find some of my personal and university projects.
 
@@ -6,10 +6,10 @@ Most of my work sits where experimental physics meets data analysis: calibrating
 
 ## Interests
 
-- Experimental data analysis and statistical fitting
-- Particle and radiation detection
-- Medical imaging
-- Machine learning for scientific data
+- Statistical modelling of noisy data and maximum-likelihood fitting
+- Imaging, computer vision and photodetectors
+- Machine learning for imaging and scientific data
+- Quantitative finance and trading, especially energy and commodities
 
 ## Selected work
 
@@ -31,7 +31,7 @@ Lab reports and Python data analysis for three experiments:
 
 - [Gamma-ray spectroscopy](https://github.com/Vlad2005-dev/EP3-gamma-spectroscopy): Gaussian peak fitting with Poisson maximum likelihood
 - [Loudspeaker resonance and impedance](https://github.com/Vlad2005-dev/EP3-loudspeaker-electromechanical-resonance-and-impedance): least-squares fitting of complex impedance
-- [Superconductivity](https://github.com/Vlad2005-dev/EP3-superconductivity)
+- [Superconductivity](https://github.com/Vlad2005-dev/EP3-superconductivity): critical temperature and critical current density of a YBCO pellet, from resistivity measurements and a Bean-model fit
 
 ## I code with
 
@@ -47,4 +47,4 @@ NumPy · SciPy · pandas · Matplotlib · PyTorch · ROOT · LaTeX · Git
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/vladimir-sheydorov-803100320/)
+[LinkedIn](https://www.linkedin.com/in/vladimir-sheydorov-803100320/) · [Email](mailto:vlad.sheydorov@gmail.com)
