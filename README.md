@@ -1,22 +1,39 @@
-<h1 align="left">Hello!</h1>
+# Vlad
 
-###
+Physics undergraduate student who enjoys programming. Here you will find some of my personal and university projects.
 
-<p align="left">I'm a physics undergrad student who enjoys programming. Here you will find some of my personal and university projects.</p>
+Most of my work sits where experimental physics meets data analysis: calibrating detectors, fitting models to noisy measurements and writing analysis code that others can rerun.
 
-###
+## Interests
 
-<h2 align="left">About me</h2>
+- Experimental data analysis and statistical fitting
+- Particle and radiation detection
+- Medical imaging
+- Machine learning for scientific data
 
-###
+## Selected work
 
-<p align="left">- I mostly work on data analysis for physics experiments<br>- I'm interested in medical imaging and machine learning</p>
+### [SH light yield](https://github.com/Vlad2005-dev/sh-light-yield)
 
-###
+PMT calibration and liquid-scintillator light-yield measurement, with analysis in ROOT/C++ and Python and a report written in LaTeX.
 
-<h2 align="left">I code with</h2>
+### [CNN MRI denoising](https://github.com/Vlad2005-dev/cnn-MRI-denoising)
 
-###
+A convolutional autoencoder in PyTorch, trained to remove synthetic Gaussian noise from MR images.
+
+### [MRI motion analysis](https://github.com/Vlad2005-dev/MRI-motion-analysis)
+
+Extracting the motion parameters of a head phantom from EPI BOLD MR images taken at 2 s intervals, using FSL's MCFLIRT alongside Python analysis.
+
+### Experimental Physics 3 labs
+
+Lab reports and Python data analysis for three experiments:
+
+- [Gamma-ray spectroscopy](https://github.com/Vlad2005-dev/EP3-gamma-spectroscopy): Gaussian peak fitting with Poisson maximum likelihood
+- [Loudspeaker resonance and impedance](https://github.com/Vlad2005-dev/EP3-loudspeaker-electromechanical-resonance-and-impedance): least-squares fitting of complex impedance
+- [Superconductivity](https://github.com/Vlad2005-dev/EP3-superconductivity)
+
+## I code with
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
@@ -26,4 +43,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
 
-###
+NumPy · SciPy · pandas · Matplotlib · PyTorch · ROOT · LaTeX · Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/vladimir-sheydorov-803100320/)
